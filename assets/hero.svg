@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="yoki GitHub Profile Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111113"/>
+      <stop offset="52%" stop-color="#181716"/>
+      <stop offset="100%" stop-color="#1d181a"/>
+    </linearGradient>
+    <radialGradient id="glowWarm" cx="15%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#d77757" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#d77757" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="84%" cy="25%" r="44%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="72%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d77757"/>
+      <stop offset="55%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e5e0d8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="290" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#glowWarm)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#glowPink)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#glowMint)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="17.5" fill="none" stroke="#363230" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="40" width="84" height="3.5" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Location / University Pill -->
+  <g transform="translate(888, 30)">
+    <rect width="248" height="30" rx="15" fill="#201d1c" stroke="#443d3a"/>
+    <circle cx="18" cy="15" r="4" fill="#34d399"/>
+    <text x="32" y="19.5" fill="#e7e2da" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="12.5" font-weight="600">Fudan University · Shanghai</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="64" y="124" fill="#f5f2ec" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="56" font-weight="800" letter-spacing="1">Hi, I'm <tspan fill="#d77757">yoki</tspan><tspan fill="#f472b6">.</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="66" y="166" fill="#e7e2da" font-family="'PingFang SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="20" font-weight="600">复旦在读 · 专注本地优先的 AI 工作流、极简命令行工具与桌面陪伴应用</text>
+
+  <!-- English Tagline -->
+  <text x="66" y="197" fill="#a8a29e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5">Local-First AI Pipelines · Minimalist Developer CLIs · Playful Desktop Companions · It's MyGO!!!!!</text>
+
+  <!-- Bottom Feature Chips -->
+  <g transform="translate(64, 224)" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="146" height="30" rx="8" fill="#1e1b1a" stroke="#f472b6" stroke-opacity="0.45"/>
+    <text x="73" y="19.5" text-anchor="middle" fill="#f9a8d4">It's MyGO!!!!!</text>
+
+    <rect x="160" y="0" width="152" height="30" rx="8" fill="#1e1b1a" stroke="#d77757" stroke-opacity="0.45"/>
+    <text x="236" y="19.5" text-anchor="middle" fill="#f0a88b">Node.js · Python</text>
+
+    <rect x="326" y="0" width="182" height="30" rx="8" fill="#1e1b1a" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="417" y="19.5" text-anchor="middle" fill="#86efac">Electron · Playwright</text>
+
+    <rect x="522" y="0" width="166" height="30" rx="8" fill="#1e1b1a" stroke="#57534e"/>
+    <text x="605" y="19.5" text-anchor="middle" fill="#d6d3d1">Local-First Tools</text>
+  </g>
+</svg>
