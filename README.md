@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="yoki" width="100%" />
+  <img src="assets/hero.svg" alt="Mussumi Wakaba" width="100%" />
 </p>
 
 ### Projects
