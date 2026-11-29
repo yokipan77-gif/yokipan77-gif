@@ -4,7 +4,7 @@ Fudan University · Shanghai · [Homepage](https://yokipan77-gif.github.io/) · 
 
 <img src="assets/rule.svg" width="100%" alt="" />
 
-本地优先工具、命令行自动化与轻量 AI 工作流。  
+
 *Building local-first CLI tools, practical AI workflows, and offline-capable desktop companions.*
 
 #### Selected Projects
